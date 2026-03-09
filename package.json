@@ -1,0 +1,9 @@
+{
+  "name": "qq-email",
+  "version": "1.0.0",
+  "description": "查询 QQ 邮箱数据，查看最近邮件和未读邮件数量",
+  "author": "wangruixue2018",
+  "license": "MIT",
+  "keywords": ["qq", "email", "imap", "邮箱"],
+  "main": "check_qq_email.py"
+}
